@@ -51,6 +51,16 @@ python wechat_cover_gen.py --demo
 | `--font` | 中文字体路径（默认自动探测） | 自动 |
 | `--demo` | 生成 4 张内置示例 | — |
 
+## 示例输出
+
+`--demo` 生成以下四张系列封面（同模板不同主题色，见 `examples/`）：
+
+| 红色 · 警示 | 蓝色 · 方法论 |
+|---|---|
+| ![红色示例](examples/demo-01-red.png) | ![蓝色示例](examples/demo-02-blue.png) |
+| **绿色 · 技术** | **紫色 · 演进** |
+| ![绿色示例](examples/demo-03-green.png) | ![紫色示例](examples/demo-04-purple.png) |
+
 ## 模板结构
 
 ```
